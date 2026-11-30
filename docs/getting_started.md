@@ -11,10 +11,10 @@ Your instructor is **Tim Fraser, PhD**, an assistant teaching professor in the p
 ## Quick Start Checklist
 
 1. **Accept the Invitation Email** to join our Canvas course, sent to your Cornell email address!
-2. **Set aside time**: Our Bootcamp runs **January 5 to January 16** (2 weeks). Please set aside time during these two weeks to complete the trainings for our modules.
+2. **Set aside time**: Our Bootcamp runs **January 4 to January 15** (2 weeks). Please set aside time during these two weeks to complete the trainings for our modules.
 3. **Check out EdDiscussion**, our message board for asking questions and getting help.
 
-> **Important**: You can start early, but you can't finish late! You are welcome to complete existing modules **early**, before January 5. We will continue to add more modules to the bootcamp, so not all modules will be available until January 5. However, the bootcamp closes on January 16 - so be sure to finish in time!
+> **Important**: You can start early, but you can't finish late! You are welcome to complete existing modules **early**, before January 5. We will continue to add more modules to the bootcamp, so not all modules will be available until January 4. However, the bootcamp closes on January 15 - so be sure to finish in time!
 
 ---
 
@@ -32,7 +32,7 @@ Your instructor is **Tim Fraser, PhD**, an assistant teaching professor in the p
 
 - **When are new modules released?** Our course content will be released according to the schedule shown here, with new content every day.
 
-- **Should I learn R or Python?** Check out [**"Read: Which Programming Language Should I choose?"**](https://canvas.cornell.edu/courses/75015/pages/read-which-programming-language-should-i-choose) This may help you in your decision!
+- **Should I learn R or Python?** Check out [**"Read: Which Programming Language Should I choose?"**](https://github.com/timothyfraser/stats_bootcamp/tree/main/docs/which_programming_language.md) This may help you in your decision!
 
 - **How to ask questions:** Post questions to peers and your instructor on our **EdDiscussion** site! Highly recommended. Best way to get a fast answer. We encourage you to answer questions for your peers!
 
