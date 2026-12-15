@@ -7,7 +7,7 @@
 
 ### ⏰ TIME & PLACE
 
-- **Dates:** January 5 - January 16, 2026
+- **Dates:** January 4 - January 15, 2027
 - **Instructional Format:** Asynchronous
 - **Location:** Virtual
 - **Course Website CANVAS link:** https://canvas.cornell.edu/courses/75015
