@@ -14,7 +14,7 @@ Your instructor is **Tim Fraser, PhD**, an assistant teaching professor in the p
 2. **Set aside time**: Our Bootcamp runs **January 4 to January 15** (2 weeks). Please set aside time during these two weeks to complete the trainings for our modules.
 3. **Check out EdDiscussion**, our message board for asking questions and getting help.
 
-> **Important**: You can start early, but you can't finish late! You are welcome to complete existing modules **early**, before January 4. We will continue to add more modules to the bootcamp, so not all modules will be available until January 4. However, the bootcamp closes on January 15 - so be sure to finish in time!
+> **Important**: You can start early, but you can't finish late! You are welcome to complete existing modules **early**, before January 4. We will continue to add more modules to the bootcamp, so not all modules will be available until January 4. However, the bootcamp ends on January 15, and everything must be finished by Monday, January 18 at 11:59 pm Eastern - so be sure to finish in time!
 
 ---
 

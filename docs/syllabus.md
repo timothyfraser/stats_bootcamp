@@ -8,6 +8,7 @@
 ### ⏰ TIME & PLACE
 
 - **Dates:** January 4 - January 15, 2027
+- **Certificate deadline:** Monday, January 18, 2027 at 11:59 pm Eastern
 - **Instructional Format:** Asynchronous
 - **Location:** Virtual
 - **Course Website CANVAS link:** https://canvas.cornell.edu/courses/75015
