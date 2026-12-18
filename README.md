@@ -1,11 +1,11 @@
-# ⭐ 2026 Statistics Bootcamp for Systems Engineering
+# ⭐ 2027 Statistics Bootcamp for Systems Engineering
 
 ![Banner Image](docs/image_banner.png)
 
 
 Welcome to our Github Repository for the **Statistics Bootcamp** for Cornell University Systems Engineering Program!
 
-- Last Updated: Winter 2026
+- Last Updated: Winter 2027
 - Maintainer: Tim Fraser <tmf77@cornell.edu>
 
 ---
