@@ -16,8 +16,8 @@ To earn the Statistical Coding and Probability Certificate, you must meet the fo
    - ✅ **Fully pass** the quiz for each of your completed modules
    - ✅ You may retake quizzes **as many times as needed** until you pass
 2. ✅ Complete the anonymous **Feedback Survey** in Module Z.
-3. ⏰ **Critical**: All of your chosen modules must be completed **WITHIN the official 2-week bootcamp time frame**.
-  - 📅 Modules completed **after the bootcamp ends** are valuable for your learning but **do not count** toward certificate eligibility
+3. ⏰ **Critical**: Finish all of your chosen modules by **Monday, January 18 at 11:59 pm Eastern**. The bootcamp runs January 4 to January 15, and you get through the end of Martin Luther King Jr. Day to wrap up.
+  - 📅 Modules completed **after January 18 at 11:59 pm Eastern** are valuable for your learning but **do not count** toward certificate eligibility
   - 🎯 Plan your module selection and pacing to ensure you finish within the bootcamp period.
 
 ---
